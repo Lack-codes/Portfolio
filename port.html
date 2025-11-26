@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Web Developer Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <link rel="stylesheet" href="prot.css" />
+</head>
+
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <div class="image-container">
+        <img src="unnamed (1).png" alt="Your Photo" class="profile-pic" />
+      </div>
+      <h1 class="animated-text">
+        <span class="name  fs-3 fw-bold">Lakshmanan</span><br />
+        <span class="role fs-5 text-secondary  fst-italic">Python Web Developer</span>
+      </h1>
+
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#section_about">About</a>
+    <a href="#section_skills">Skills</a>
+    <a href="#section_skills">Services</a>
+    <a href="#section_projects">Projects</a>
+    <a href="#section_contact">Contact</a>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- About Section -->
+    <section id="section_about" class="section about">
+      <h2 class="fw-bold">About Me</h2>
+      <p class="  fw-bolder  text-light">
+        Hi, I'm a passionate Python Full Stack Developer specializing in building scalable web applications using
+        Django, Flask, and modern frontend technologies. I enjoy crafting clean, efficient, and maintainable code, and
+        constantly learning new tools and techniques to improve user experiences.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="section_skills" class="section skills">
+      <h2 class="fw-bold">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <img class="skillogo" src="python-sign-3d-rendering-illustration-png.webp" alt="Python" /><br />
+          Python
+        </div>
+        <div class="skill-card">
+          <img class="skillogo" src="download-html5-removebg-preview.png" alt="HTML" /><br />
+          HTML
+        </div>
+        <div class="skill-card">
+          <img class="skillogo" src="css-3-logo-png_seeklogo-297888.png" alt="CSS" /><br />
+          CSS
+        </div>
+        <div class="skill-card">
+          <img class="skillogo" src="boot-removebg-preview.png" alt="Bootstrap" /><br />
+          Bootstrap
+        </div>
+        <div class="skill-card">
+          <img class="skillogo" src="git.logo-removebg-preview.png" alt="Git" /><br />
+          Git
+        </div>
+        <div class="skill-card">
+          <img class="skillogo" src="django-removebg-preview.png" alt="Django" /><br />
+          Django
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Services -->
+    <section id="services" class="py-5">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-5">Services</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card bg-dark text-white p-4 shadow service-card">
+              <i class="fa-solid fa-code fa-2x mb-3 text-primary"></i>
+              <h5>Web Development</h5>
+              <p>I build responsive, scalable, and fast websites using modern frameworks.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card bg-dark text-white p-4 shadow service-card">
+              <i class="fa-solid fa-laptop-code fa-2x mb-3 text-success"></i>
+              <h5>Frontend Design</h5>
+              <p>Pixel-perfect, user-friendly interfaces with smooth animations and interactions.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card bg-dark text-white p-4 shadow service-card">
+              <i class="fa-solid fa-database fa-2x mb-3 text-warning"></i>
+              <h5>Backend Development</h5>
+              <p>Robust server-side logic and REST APIs to power your applications.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="section_projects" class="section projects">
+      <h2 class="fw-bold">Projects</h2>
+      <div class="project-cards">
+        <div class="project-card">
+          <h3 class="fw-bold">Portfolio Website</h3>
+          <p class="fw-semibold">
+            Responsive and animated portfolio built with HTML, CSS, and JS.
+          </p>
+        </div>
+        <div class="project-card">
+          <h3 class="fw-bold">Blog Platform</h3>
+          <p class="fw-semibold text-primary">
+            Dynamic blog using Node.js, Express, and MongoDB.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- contant Section -->
+    <section id="section_contact" class="section contact">
+      <h2>Contact</h2>
+      <div class="contact-box">
+        <div class="contact-row">
+          <i class="fa-solid fa-envelope"></i>
+          <a href="mailto:lakshmanan1920@gmail.com">Email</a>
+        </div>
+        <div class="contact-row">
+          <i class="fab fa-github"></i>
+          <a href="https://github.com/Lack-codes?tab=repositories" target="_blank">GitHub</a>
+        </div>
+        <div class="contact-row">
+          <i class="fab fa-linkedin"></i>
+          <a href="https://www.linkedin.com/in/lakshmanan-k-713371315/" target="_blank">Linkedin</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="thank-you">
+    <p>💐 Thank you for visiting my portfolio. I appreciate your time and interest.</p>
+    <p>Let's build something great together:)</p>
+  </footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+</body>
+
+</html>
